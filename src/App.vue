@@ -2,6 +2,7 @@
 import { RouterLink, RouterView } from 'vue-router';
 import { onMounted } from 'vue';
 import { initFlowbite} from 'flowbite';
+import ToastPlugin from 'vue-toast-notification';
 
 onMounted(() => {
   initFlowbite();
